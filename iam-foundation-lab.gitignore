@@ -1,0 +1,66 @@
+# ─────────────────────────────────────────────
+# RAPPORTS D'AUDIT — données clients potentiellement sensibles
+# ─────────────────────────────────────────────
+Reports/
+Audits/
+Output/
+*.csv
+!templates/*.csv
+!docs/*.csv
+
+# ─────────────────────────────────────────────
+# LOGS D'EXÉCUTION
+# ─────────────────────────────────────────────
+*.log
+Audit-*.log
+Pre-Migration-*.log
+
+# ─────────────────────────────────────────────
+# FICHIERS DE SCELLAGE (si utilisé avec iam-evidence-sealer)
+# ─────────────────────────────────────────────
+*.sha256
+*.manifest
+*.tsr
+
+# ─────────────────────────────────────────────
+# CREDENTIALS ET CONFIGURATION LOCALE
+# ─────────────────────────────────────────────
+*.pfx
+*.p12
+*.key
+*.pem
+config.local.ps1
+config.local.json
+.env
+*credentials*.json
+*secret*.json
+
+# ─────────────────────────────────────────────
+# EXPORTS AD / ENTRA ID — données annuaire
+# ─────────────────────────────────────────────
+AD_Export_*.csv
+Entra_Export_*.csv
+SIRH_Export_*.csv
+Pre-Migration-Checklist_*.xlsx
+
+# ─────────────────────────────────────────────
+# FICHIERS TEMPORAIRES POWERSHELL
+# ─────────────────────────────────────────────
+*.ps1xml
+*.tmp
+*.bak
+
+# ─────────────────────────────────────────────
+# SYSTÈME
+# ─────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+
+# ─────────────────────────────────────────────
+# IDE / ÉDITEURS
+# ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
